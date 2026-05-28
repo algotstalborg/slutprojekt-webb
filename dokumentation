@@ -1,0 +1,58 @@
+Manuellt test desktop:
+
+- Layouten visas rätt på större skärmar
+- Hover-effekt funkar på knapp och rutor
+- Text och bild är centrerad korrekt
+- Inga element hamnar utanför sidan
+
+Manuellt test mobil:
+
+- Flexbox-layouten anpassar sig korrekt
+- Rutor (.feature-squar och .review-square) ligger vertikalt på mindre skärmar
+- Hero-sektionen fyller skärmen korrekt
+
+Wave:
+
+- Färgkontraster mellan text och bakgrund
+- Rubriker använder bra struktur
+- Inga fel, AIM score 10 av 10
+
+Validator:
+
+- Inga syntaxfel i CSS
+- HTMLstrukturen är standard
+
+Bildoptimering:
+
+Originalbilden var för stor.
+
+- Gjorde bilden från png till jpeg
+- Sänkte bildkvalitet
+- Filstorleken gick från typ 2.5 mb till 170 kb
+
+det gör att:
+- Snabbare laddningstid
+- Bättre prestanda på mobil
+- Lägre datamängd för användaren
+
+Design och tankar bakom sidan:
+
+Jag valde en mörk design med lila detaljer för att skapa en tydlig kontrast.
+Lila är ovanligt naturligt och känns lite fancy. Mina användare ska känna sig speciella.
+
+Designval
+
+- Mörk bakgrund ger modern vibe
+- Lila används för att framhäva rubriker och knappar
+- Rundade hörn för ett mjukt utseende
+- Hover-effekter gör sidan mer interaktiv
+
+Jag använde flexbox för att:
+
+- Centrera innehåll
+- Anpassa rutor på mindre skärmar
+
+Hero-sektionen gjordes i fullskärm (100vh) för att ge ett tydligt första intryck
+
+klockan är lowkey stabilt 23:50 just nu, har gjort det här i typ 4 timmar streck </3
+im out✌️

@@ -1,0 +1,114 @@
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body{
+  font-family: Arial,Helvetica,sans-serif;
+  background: #0f0f0f;
+  color: #fff;
+}
+
+.hero{
+  height: 100vh;
+  background: url("silly-duva.jpg");
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding: 60px 20px;
+  text-align: center;
+}
+
+.hero h1{
+  font-size: 60px;
+  color: rgb(164, 28, 226);
+  margin-bottom: 15px;
+}
+
+.hero p{
+  font-size: 20px;
+  margin-bottom: 25px;
+  background: rgba(0,0,0);
+}
+
+button{
+  padding: 15px 30px;
+  border: 0;
+  border-radius: 30px;
+  background: rgb(164, 28, 226);
+  color: #ffffff;
+  font-size: 18px;
+  transition: 0.3s;
+}
+
+button:hover{
+  transform: scale(1.1)
+}
+
+.features{
+  padding: 60px;
+  text-align: center;
+}
+
+.reviews{
+  padding: 60px;
+  text-align: center;
+  background: #161616
+}
+
+.features h2{
+  font-size: 40px;
+  margin-bottom: 40px;
+}
+.reviews h2{
+  font-size: 40px;
+  margin-bottom: 40px;
+}
+
+.feature-container{
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.feature-square{
+  background: #1c1c1c;
+  padding: 30px;
+  width: 300px;
+  border-radius: 15px;
+  transition: 0.3s;
+}
+
+.feature-square:hover{
+  transform: translateY(-10px)
+}
+
+.feature-square h3{
+  color: rgb(164, 28, 226);
+  margin-bottom: 15px;
+}
+
+.review-container{
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.review-square{
+  background: #222;
+  padding: 25px;
+  width: 300px;
+  border-radius: 15px;
+}
+
+footer{
+  text-align: center;
+  padding: 20px;
+  background: #000;
+}
